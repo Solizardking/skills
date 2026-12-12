@@ -6,6 +6,16 @@ Works with Claude Code, Gemini CLI, Codex CLI, and other SKILL-compatible agents
 
 📖 [Documentation](https://docs.coingecko.com/ai-integration/agent-skill) · 🦞 [ClawHub](https://clawhub.ai/coingecko/skills/coingecko-api)
 
+## LEAN Skill Hub
+
+This repository distributes the standalone CoinGecko agent skill. Browse the wider [LEAN Skill Hub](https://skills.lean.trading), the [CoinGecko catalog skill](https://skills.lean.trading/api/skills/coingecko/SKILL.md), or the [master catalog source](https://github.com/Solizardking/skillhub-main). The catalog version and this standalone version may differ; neither link is a claim of formal certification.
+
+Install this standalone repository with the skills CLI:
+
+```bash
+npx skills add Solizardking/skills
+```
+
 ## Installation
 
 ### Coding Agents
