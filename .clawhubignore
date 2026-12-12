@@ -1,3 +1,5 @@
 # Repository plumbing that is not part of the published SKILL.
 .github/
 .claude/
+# Separate MagicBlock catalog entry; do not ship inside CoinGecko API.
+skills/magicblock/
