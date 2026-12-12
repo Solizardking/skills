@@ -3,8 +3,8 @@
   "slug": "anthropic-skills/internal-comms",
   "name": "internal-comms",
   "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).",
-  "source": "https://skills.x402agent.io/api/skills/anthropic-skills/internal-comms/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/anthropic-skills/internal-comms/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/anthropic-skills/internal-comms/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/anthropic-skills/internal-comms/metadata.json",
   "bundleHash": "sha256-3ec11d5edb26c8466fdc502e1c00e539a16227f93e1812e7e15855cd300f580e",
   "merkleLeaf": "sha256-b8e1e76bc235ba03a6191eff8d6d8aa05ade601874bf87793a0dec746c5f0576",
   "files": [
@@ -19,7 +19,7 @@
       "sha256": "sha256-067b7587a344a928fc6534ef66b1bcd591fc7c26d207ea7ca3334aeb678d6475"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

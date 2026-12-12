@@ -3,8 +3,8 @@
   "slug": "anthropic-skills/webapp-testing",
   "name": "webapp-testing",
   "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
-  "source": "https://skills.x402agent.io/api/skills/anthropic-skills/webapp-testing/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/anthropic-skills/webapp-testing/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/anthropic-skills/webapp-testing/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/anthropic-skills/webapp-testing/metadata.json",
   "bundleHash": "sha256-ab72dacf1345dfaba13d3963c387a7e74c71f162c9e96b1a8989c8b6f02d7e71",
   "merkleLeaf": "sha256-3c79a7634660c8b46a1ea558acedf7dcddbbce8cc3fdbb3581b313a395dea6eb",
   "files": [
@@ -24,7 +24,7 @@
       "sha256": "sha256-51b7349e77ec63b7744a6f63647e7566a0b4d2e301121cc10e8c2113af6556a2"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

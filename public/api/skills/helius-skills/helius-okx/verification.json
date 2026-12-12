@@ -3,8 +3,8 @@
   "slug": "helius-skills/helius-okx",
   "name": "helius-okx",
   "description": "Build Solana trading and intelligence applications combining OKX DEX aggregation with Helius infrastructure. Integration-only layer — describes when and how to compose OKX tools with Helius tools for swaps, token discovery, smart money signals, meme token analysis, and portfolio intelligence.",
-  "source": "https://skills.x402agent.io/api/skills/helius-skills/helius-okx/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/helius-skills/helius-okx/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/helius-skills/helius-okx/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/helius-skills/helius-okx/metadata.json",
   "bundleHash": "sha256-21da00284f05ef1a503893bee2ecde05a435bc334bbfaa63ca499a2bb3dba3c4",
   "merkleLeaf": "sha256-fd2bd9daa116debc3d8b37a6b7ab07a15e393f60673a536729075139a77f7477",
   "files": [
@@ -24,7 +24,7 @@
       "sha256": "sha256-2e47ac3e8f6a51c33789b9ca4a4a61f8370d06c066dec2274a5dab00cf1a701b"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

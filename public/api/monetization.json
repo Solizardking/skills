@@ -1,6 +1,6 @@
 {
   "schemaVersion": "skillhub-monetization/v1",
-  "generatedAt": "1970-01-01T00:00:00.000Z",
+  "generatedAt": "2026-12-12T23:20:42.790Z",
   "commerceKit": {
     "package": "@solana-commerce/kit",
     "component": "PaymentButton",
@@ -2701,6 +2701,19 @@
     {
       "slug": "index-bot",
       "name": "index-bot",
+      "category": "Dev Tools / Agents",
+      "mode": "tip",
+      "merchant": {
+        "name": "Skill Hub",
+        "wallet": ""
+      },
+      "network": "mainnet",
+      "onchainEnabled": false,
+      "offchainEnabled": false
+    },
+    {
+      "slug": "lean-prover-service",
+      "name": "lean-prover-service",
       "category": "Dev Tools / Agents",
       "mode": "tip",
       "merchant": {
@@ -8330,6 +8343,19 @@
     {
       "slug": "shadcn",
       "name": "shadcn",
+      "category": "Utilities",
+      "mode": "tip",
+      "merchant": {
+        "name": "Skill Hub",
+        "wallet": ""
+      },
+      "network": "mainnet",
+      "onchainEnabled": false,
+      "offchainEnabled": false
+    },
+    {
+      "slug": "spec-gen",
+      "name": "spec-gen",
       "category": "Utilities",
       "mode": "tip",
       "merchant": {

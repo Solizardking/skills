@@ -3,8 +3,8 @@
   "slug": "helius-skills/helius-jupiter",
   "name": "helius-jupiter",
   "description": "Build Solana DeFi applications combining Jupiter APIs with Helius infrastructure. Covers token swaps (Swap API V2), lending/borrowing (Lend protocol), limit orders (Trigger), DCA (Recurring), token/price data, transaction submission via Sender, fee optimization, real-time streaming, and wallet intelligence.",
-  "source": "https://skills.x402agent.io/api/skills/helius-skills/helius-jupiter/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/helius-skills/helius-jupiter/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/helius-skills/helius-jupiter/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/helius-skills/helius-jupiter/metadata.json",
   "bundleHash": "sha256-5183c7bcc49d7f8f9d49485d4e8f074c90a7c0e5ebb9d85b4655fcd1f455b797",
   "merkleLeaf": "sha256-2a6846a5218bdd05a314d3457b49588343254662e49c107a66a0ae389a2611a3",
   "files": [
@@ -99,7 +99,7 @@
       "sha256": "sha256-b4305223458451f428a5a2918d7d4e47ca243d508669ab8937728bfdd1a4be4d"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

@@ -3,8 +3,8 @@
   "slug": "viem-integration",
   "name": "viem-integration",
   "description": "Integrate EVM blockchains using viem. Use when user says \"read blockchain data\", \"send transaction\", \"interact with smart contract\", \"connect to Ethereum\", \"use viem\", \"use wagmi\", \"wallet integration\", \"viem setup\", or mentions blockchain/EVM development with TypeScript.",
-  "source": "https://skills.x402agent.io/api/skills/viem-integration/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/viem-integration/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/viem-integration/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/viem-integration/metadata.json",
   "bundleHash": "sha256-5537ea966d39fc147d941c9a11ca81181b466b8bac23b61bdad776d17c9bdb7e",
   "merkleLeaf": "sha256-3e70a47261ca72dcc9607a4ad730298e87466d9cddc485c5e9cc73af7e39c14c",
   "files": [
@@ -44,7 +44,7 @@
       "sha256": "sha256-25eac48a94f749c41a9b25093442ad9794e404d0c8a0b09360c5f276192b2448"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

@@ -3,8 +3,8 @@
   "slug": "robinhood-agent-forge",
   "name": "robinhood-agent-forge",
   "description": "Prepare, register, inspect, and safely operate chain-scoped AI agent identities on Robinhood Chain (EVM/ERC-8004-compatible) or Solana (SVM/Metaplex Core) through Cheshire Terminal and the open-source robinhood-agents SDK. Use for chain selection, deployment verification, metadata, unsigned EVM registration intents, wallet-authorized sponsored Solana identity mints, ownership and authority review, reputation, validation, or guarded infrastructure deployment.",
-  "source": "https://skills.x402agent.io/api/skills/robinhood-agent-forge/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/robinhood-agent-forge/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/robinhood-agent-forge/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/robinhood-agent-forge/metadata.json",
   "bundleHash": "sha256-b14b16dac8f765897829105e008ef70aa2c349208933033b3217c3222a78292f",
   "merkleLeaf": "sha256-1e04837361049a5d89f084f7023618a3cde5832f324ee296f408e4f20e19660a",
   "files": [
@@ -34,7 +34,7 @@
       "sha256": "sha256-c98560cabb25bdd4317cc4adbc5d14dfc35b1a630062f17b1c4e1d0eb3980793"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

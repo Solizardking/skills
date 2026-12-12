@@ -3,8 +3,8 @@
   "slug": "anthropic-skills/canvas-design",
   "name": "canvas-design",
   "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
-  "source": "https://skills.x402agent.io/api/skills/anthropic-skills/canvas-design/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/anthropic-skills/canvas-design/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/anthropic-skills/canvas-design/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/anthropic-skills/canvas-design/metadata.json",
   "bundleHash": "sha256-5a1e60977adac16eb5f5cd7148d0242dc451db010ed22a61afed25873eff25c0",
   "merkleLeaf": "sha256-49b160cb22bd824e8a38ae7188ad1f55a6fe805f995e9613e3853cb4c3d66bf9",
   "files": [
@@ -19,7 +19,7 @@
       "sha256": "sha256-a1f288079624402f30682753c1d43920b6664785698d21d3e7aa197450a6448b"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

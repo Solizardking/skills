@@ -3,9 +3,9 @@
 <img src="./assets/hub-banner.svg" alt="Skill Hub — an animated constellation of agent skills" width="100%" />
 
 [![skills.sh](https://skills.sh/b/Solizardking/skills)](https://skills.sh/Solizardking/skills)
-![Skills](https://img.shields.io/badge/skills-645-8A2BE2?style=flat-square) ![Categories](https://img.shields.io/badge/categories-10-00C2FF?style=flat-square) ![Google](https://img.shields.io/badge/google_integration-69_skills-4285F4?style=flat-square) ![NVIDIA](https://img.shields.io/badge/nvidia_integration-229_skills-76B900?style=flat-square) ![Verified](https://img.shields.io/badge/merkle-verified-14F195?style=flat-square) ![Arweave](https://img.shields.io/badge/arweave-permanent-222222?style=flat-square) ![Solana](https://img.shields.io/badge/solana-anchored-9945FF?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-647-8A2BE2?style=flat-square) ![Categories](https://img.shields.io/badge/categories-10-00C2FF?style=flat-square) ![Google](https://img.shields.io/badge/google_integration-69_skills-4285F4?style=flat-square) ![NVIDIA](https://img.shields.io/badge/nvidia_integration-229_skills-76B900?style=flat-square) ![Verified](https://img.shields.io/badge/merkle-verified-14F195?style=flat-square) ![Arweave](https://img.shields.io/badge/arweave-permanent-222222?style=flat-square) ![Solana](https://img.shields.io/badge/solana-anchored-9945FF?style=flat-square)
 
-**645 installable agent skills** — including a **69-skill Google integration** and a **229-skill NVIDIA stack** (CUDA, Jetson, NeMo, DeepStream, cuOpt, TAO, Holoscan, Earth-2). Every one is a `SKILL.md` playbook your agent can pull off the shelf —
+**647 installable agent skills** — including a **69-skill Google integration** and a **229-skill NVIDIA stack** (CUDA, Jetson, NeMo, DeepStream, cuOpt, TAO, Holoscan, Earth-2). Every one is a `SKILL.md` playbook your agent can pull off the shelf —
 hashed, Merkle-rooted, and ready to be pinned to Arweave and anchored on Solana.
 
 *Pick a cabinet. Pull the lever. The right playbook lights up.* 🕹️
@@ -21,7 +21,7 @@ Ten zones. Every skill lives in exactly one. Click a zone to jump to its catalog
 | Zone | Skills | Power level | What lives here |
 |---|---:|---|---|
 | [🟣 **Solana / Blockchain**](#-solana--blockchain) | 157 | `████████████░░░░░░` | The deep end: DeFi, perps, tokens, ZK, and on-chain agents |
-| [🛠️ **Dev Tools / Agents**](#️-dev-tools--agents) | 87 | `███████░░░░░░░░░░░` | Build, orchestrate, and ship with agent tooling |
+| [🛠️ **Dev Tools / Agents**](#️-dev-tools--agents) | 88 | `███████░░░░░░░░░░░` | Build, orchestrate, and ship with agent tooling |
 | [📣 **Google / Ads**](#-google--ads) | 11 | `█░░░░░░░░░░░░░░░░░` | Google Ads APIs, campaigns, and reporting |
 | [📈 **Google / Analytics**](#-google--analytics) | 2 | `█░░░░░░░░░░░░░░░░░` | GA4 data APIs and measurement |
 | [☁️ **Google / Cloud**](#️-google--cloud) | 56 | `████░░░░░░░░░░░░░░` | GCP, GKE, BigQuery, Vertex, and friends |
@@ -29,7 +29,7 @@ Ten zones. Every skill lives in exactly one. Click a zone to jump to its catalog
 | [📍 **Local / Web Services**](#-local--web-services) | 9 | `█░░░░░░░░░░░░░░░░░` | Weather, places, food, and everyday web services |
 | [🎬 **Media / Devices**](#-media--devices) | 24 | `██░░░░░░░░░░░░░░░░` | Audio, video, images, TTS, cameras, and gadgets |
 | [💬 **Productivity / Messaging**](#-productivity--messaging) | 23 | `██░░░░░░░░░░░░░░░░` | Notes, tasks, chat, and mail on autopilot |
-| [🧰 **Utilities**](#-utilities) | 47 | `████░░░░░░░░░░░░░░` | Handy one-off power tools |
+| [🧰 **Utilities**](#-utilities) | 48 | `████░░░░░░░░░░░░░░` | Handy one-off power tools |
 
 ## 🧭 Codebase Map
 
@@ -37,7 +37,7 @@ The hub is a source catalog plus generated distribution surfaces. Canonical skil
 
 | Layer | What it contains | Main paths |
 |---|---|---|
-| Skill sources | 645 canonical skills. Each slug is the directory path (relative to `skills/`) that owns a `SKILL.md`. | `skills/*/SKILL.md`, `skills/google/**/SKILL.md`, `skills/nvidia/*/SKILL.md`, `skills/anthropic-skills/*/SKILL.md`, plus optional `references/`, `scripts/`, `assets/`, and `agents/` folders |
+| Skill sources | 647 canonical skills. Each slug is the directory path (relative to `skills/`) that owns a `SKILL.md`. | `skills/*/SKILL.md`, `skills/google/**/SKILL.md`, `skills/nvidia/*/SKILL.md`, `skills/anthropic-skills/*/SKILL.md`, plus optional `references/`, `scripts/`, `assets/`, and `agents/` folders |
 | Catalog builder | The single source of generated truth for README, Hub docs, catalog JSON, public API, static UI, bundle hashes, and Merkle registry. | [`scripts/build-catalog.mjs`](./scripts/build-catalog.mjs), [`catalog.json`](./catalog.json), [`skills.sh.json`](./skills.sh.json), [`HUB.md`](./HUB.md) |
 | Installer CLI | Lists and installs skills into agent skill roots without external dependencies. | [`bin/skills.mjs`](./bin/skills.mjs), [`package.json`](./package.json) |
 | Static site and API | Browser catalog, per-skill metadata, mirrored `SKILL.md` files, copied public resources, CORS-ready JSON endpoints, and generated payment config. | [`public/index.html`](./public/index.html), [`public/api/skills.json`](./public/api/skills.json), `public/api/skills/**`, [`public/api/monetization.json`](./public/api/monetization.json) |
@@ -48,12 +48,12 @@ The hub is a source catalog plus generated distribution surfaces. Canonical skil
 
 ### Source Families
 
-This is the same 645-skill inventory grouped by where the source directories live. The full per-skill catalog appears below.
+This is the same 647-skill inventory grouped by where the source directories live. The full per-skill catalog appears below.
 
 | Source family | Skills | What it covers |
 |---|---:|---|
 | `nvidia/*` | 229 | NVIDIA accelerated computing: CUDA/cuDF, Jetson BSP, NeMo, DeepStream, cuOpt, TAO, Holoscan, Earth-2, Dynamo, and digital health. |
-| `single/root skills` | 137 | One-skill source directories for local tools, messaging, utilities, media, devices, and specialized workflows. |
+| `single/root skills` | 139 | One-skill source directories for local tools, messaging, utilities, media, devices, and specialized workflows. |
 | `google/*` | 69 | Nested Google Ads, Analytics, Cloud, GKE, BigQuery, Firebase, Gemini, and Well-Architected Framework skills. |
 | `pump/pumpfun/*` | 29 | Pump.fun and pump-program launch, fee, security, wallet, testing, SDK, and token-lifecycle workflows. |
 | `solana/*` | 25 | Solana development, formal verification, Clawd, Redpill verifier, rent-free, and agentic-commerce skills. |
@@ -415,7 +415,7 @@ Every skill, every zone. Click a zone to expand it — descriptions keep the exa
 
 ### 🛠️ Dev Tools / Agents
 
-> Build, orchestrate, and ship with agent tooling — **87 skills**
+> Build, orchestrate, and ship with agent tooling — **88 skills**
 
 <details>
 <summary>Open the Dev Tools / Agents cabinet</summary>
@@ -472,6 +472,7 @@ Every skill, every zone. Click a zone to expand it — descriptions keep the exa
 | [`in-progress/claude-handoff`](./skills/in-progress/claude-handoff/SKILL.md) | claude-handoff | Hand the current conversation off to a fresh background agent that picks up the work immediately. |
 | [`in-progress/wizard`](./skills/in-progress/wizard/SKILL.md) | wizard | Generate an interactive bash wizard that walks a human through a manual procedure — third-party setup, a one-off migration, an A→B state transition — opening URLs, capturing values, confirming each step, and writing .env files and GitHub Actions secrets. |
 | [`index-bot`](./skills/index-bot/SKILL.md) | index-bot | This skill should be used when the user asks to "create an index", "build a basket of top assets", "buy a weighted basket", "make a portfolio of assets", "equal-weight basket", "rebalance my portfolio", "track the top N tokens", or wants an automated, weighted multi-asset basket that buys in one pass and rebalances on a cadence. Builds the basket spec, delegates each buy and rebalance swap to the swap-integration Trading API flow, and records target weights in state. |
+| [`lean-prover-service`](./skills/lean-prover-service/SKILL.md) | lean-prover-service | Use the Lean prover service at prover.clawdcompute.us (open access) and the lean-prover CLI — POST /v1/verify to kernel-check Lean statements and whole files under the pinned v4.36.0 toolchain with a kernel axiom audit, POST /v1/prove to fill sorry holes through the verify-gated prover loop, and report verdicts under the claim ceiling "formally verified under documented assumptions". |
 | [`learn-taste`](./skills/learn-taste/SKILL.md) | learn-taste | Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check. |
 | [`liquidity-planner`](./skills/liquidity-planner/SKILL.md) | liquidity-planner | This skill should be used when the user asks to "provide liquidity", "create LP position", "add liquidity to pool", "become a liquidity provider", "create v3 position", "create v4 position", "concentrated liquidity", "set price range", or mentions providing liquidity, LP positions, or liquidity pools on Uniswap. Generates deep links to create positions in the Uniswap interface. |
 | [`lp-integration`](./skills/lp-integration/SKILL.md) | lp-integration | Integrate Uniswap liquidity provisioning (LP) into applications via the LP REST API. Use when the user says "LP API", "liquidity provisioning API", "provide liquidity programmatically", "create LP position via API", "add liquidity via API", "increase liquidity", "decrease liquidity", "remove liquidity", "claim LP fees", "collect LP fees", "manage LP positions in code", or mentions building a backend, bot, or frontend that creates or manages Uniswap v2/v3/v4 liquidity positions through an API. Also use when debugging LP API calls (e.g. /lp/create, /lp/check_approval, /lp/increase, /lp/decrease, /lp/claim_fees), unexpected response fields, the approval or EIP-712 permit flow, or transaction-building errors for liquidity positions. For generating deep links to the Uniswap web app instead of calling the API, use the liquidity-planner skill; for using the Uniswap v4 SDK directly rather than the REST API, use the v4-sdk-integration skill. |
@@ -952,7 +953,7 @@ Every skill, every zone. Click a zone to expand it — descriptions keep the exa
 
 ### 🧰 Utilities
 
-> Handy one-off power tools — **47 skills**
+> Handy one-off power tools — **48 skills**
 
 <details>
 <summary>Open the Utilities cabinet</summary>
@@ -1001,6 +1002,7 @@ Every skill, every zone. Click a zone to expand it — descriptions keep the exa
 | [`research-and-web/browser-harness`](./skills/research-and-web/browser-harness/SKILL.md) | browser-harness | Direct browser control via CDP. Use when the user wants to automate, scrape, test, or interact with web pages. Connects to the user's already-running Chrome. |
 | [`research-and-web/research-prompt`](./skills/research-and-web/research-prompt/SKILL.md) | research-prompt | Write a single-paragraph Deep Research prompt to hand to a human researcher (or a deep-research AI). Use when the user wants a research brief, a "deep research prompt", a one-paragraph task for a researcher, or asks "what should our researcher look for". Produces ONE tight paragraph with full context, numbered sub-questions, and per-finding output format. |
 | [`shadcn`](./skills/shadcn/SKILL.md) | shadcn | Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI, including chat interfaces. Provides project context, component docs, and usage examples. Applies when working with shadcn/ui, component registries, presets, --preset codes, or any project with a components.json file. Also triggers for "shadcn init", "create an app with --preset", or "switch to --preset". |
+| [`spec-gen`](./skills/spec-gen/SKILL.md) | spec-gen | Generate an Aristotle-style SPEC.md for a Rust file or crate with the specgen pipeline — ingest the sources, draft numbered properties in the house format (plain statement, Lean statement skeleton, covered region, stated contracts), compile-check every Lean statement against the prover, and emit a spec whose claim ceiling is compile-checked statements, never proved properties. |
 | [`swap-integration`](./skills/swap-integration/SKILL.md) | swap-integration | Integrate Uniswap swaps into applications. Use when user says "integrate swaps", "uniswap", "trading api", "add swap functionality", "build a swap frontend", "create a swap script", "smart contract swap integration", "use Universal Router", "Trading API", or mentions swapping tokens via Uniswap. |
 | [`thinking-and-docs/brain-to-docs`](./skills/thinking-and-docs/brain-to-docs/SKILL.md) | brain-to-docs | Use when the user wants to extract project vision, decisions, and preferences from his head into clear documentation (README + ADRs) through a back-and-forth Q&A loop. Triggers on "brain-to-docs", "build out the docs", "extract the vision", "let's document this project". |
 | [`thinking-and-docs/read-all-adrs`](./skills/thinking-and-docs/read-all-adrs/SKILL.md) | read-all-adrs | Read every ADR markdown file in the project's docs/adr/ folder so you have full context on past decisions. Use only when the user explicitly calls it. |
@@ -1033,17 +1035,17 @@ Verify any skill later: fetch its `verification.json`, re-hash the bundle, check
 
 | Artifact | Where |
 |---|---|
-| Catalog JSON | [`catalog.json`](./catalog.json) · https://skills.x402agent.io/api/skills.json |
+| Catalog JSON | [`catalog.json`](./catalog.json) · https://skills.lean.trading/api/skills.json |
 | Merkle registry | [`.well-known/onchain-skill-registry.json`](./public/.well-known/onchain-skill-registry.json) |
-| Per-skill proof | https://skills.x402agent.io/api/skills/solana-dev/verification.json |
-| Live catalog UI | https://skills.x402agent.io/skills |
+| Per-skill proof | https://skills.lean.trading/api/skills/solana-dev/verification.json |
+| Live catalog UI | https://skills.lean.trading/skills |
 | Publish receipts | `onchain/publish-receipt.json` (created by `publish:onchain`) |
 
 ## 🔄 How It Stays Fresh
 
 - Everything you just read is **generated** by `npm run build:catalog` — README, banner SVGs, catalog JSON, the public site, and the Merkle registry all rebuild from the skills on disk.
 - Nested skills are discovered recursively (`google/*`, `nvidia/*`, and friends publish through the same pipeline).
-- The production mirror is https://skills.x402agent.io — same build output, served statically.
+- The production mirror is https://skills.lean.trading — same build output, served statically.
 - Add a skill folder with a `SKILL.md` under `skills/`, rebuild, and it appears everywhere: README, JSON API, site, and the next on-chain anchor.
 
 ### Realtime skill relay

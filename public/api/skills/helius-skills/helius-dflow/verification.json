@@ -3,8 +3,8 @@
   "slug": "helius-skills/helius-dflow",
   "name": "helius-dflow",
   "description": "Build Solana trading applications combining DFlow trading APIs with Helius infrastructure. Covers spot swaps (imperative and declarative), prediction markets, real-time market streaming, Proof KYC, the DFlow Agent CLI for autonomous trading, transaction submission via Sender, fee optimization, shred-level streaming via LaserStream, and wallet intelligence.",
-  "source": "https://skills.x402agent.io/api/skills/helius-skills/helius-dflow/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/helius-skills/helius-dflow/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/helius-skills/helius-dflow/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/helius-skills/helius-dflow/metadata.json",
   "bundleHash": "sha256-d483e66408218765f72e29cdfebfb9cf510ee199e3f2bc27b61737d31c186fd7",
   "merkleLeaf": "sha256-88acbd0e48b56ab9fa61a8f95928cbc39abff17b8997d3da1202fed8e385f3b2",
   "files": [
@@ -84,7 +84,7 @@
       "sha256": "sha256-34248ce8976560321c07bc99cd6b26b687a933eb50178e16c8901cacd81ee458"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

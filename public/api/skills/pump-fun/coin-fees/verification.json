@@ -3,8 +3,8 @@
   "slug": "pump-fun/coin-fees",
   "name": "coin-fees",
   "description": "Inspect and manage creator fees on pump.fun — determine fee destinations (cashback, shared config, or direct creator), collect fees, distribute shared fees to shareholders, and query vault balances. Prefer runnable Node scripts in this skill folder; use @pump-fun/pump-sdk and @pump-fun/pump-swap-sdk for custom integrations.",
-  "source": "https://skills.x402agent.io/api/skills/pump-fun/coin-fees/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/pump-fun/coin-fees/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/pump-fun/coin-fees/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/pump-fun/coin-fees/metadata.json",
   "bundleHash": "sha256-d4f09dbbc9078e31525ea867d501a19cab17fad4951444fa28c6b83ee70f19c2",
   "merkleLeaf": "sha256-f6dfb7643f6703667bd99e3508958d38e5db7d72e7a4207df9cd5e48a82f8bdc",
   "files": [
@@ -94,7 +94,7 @@
       "sha256": "sha256-889041d419c3db5532d61a0c32d48dd2949c61111c5d0236340caf67df6c2621"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

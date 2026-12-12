@@ -3,8 +3,8 @@
   "slug": "helius-skills/svm",
   "name": "svm",
   "description": "Explore Solana's architecture and protocol internals. Covers the SVM execution engine, account model, consensus, transactions, validator economics, data layer, development tooling, and token extensions using the Helius blog, SIMDs, and Agave/Firedancer source code.",
-  "source": "https://skills.x402agent.io/api/skills/helius-skills/svm/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/helius-skills/svm/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/helius-skills/svm/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/helius-skills/svm/metadata.json",
   "bundleHash": "sha256-c42eba69e1b1b31deb3949c92f2bb201c8a8888f1e8cacc2bfd667d62dbf0e69",
   "merkleLeaf": "sha256-f1d11329a52d140d880bef7389aca47e1d1968fd09574231947b13e121cc7a2c",
   "files": [
@@ -69,7 +69,7 @@
       "sha256": "sha256-90a19b7a7f74822f2ff63a15ca414752d5fcdd65f2b0b5e9e8bb8bf965f85fef"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

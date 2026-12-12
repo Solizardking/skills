@@ -3,8 +3,8 @@
   "slug": "ask-emil",
   "name": "ask-emil",
   "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
-  "source": "https://skills.x402agent.io/api/skills/ask-emil/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/ask-emil/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/ask-emil/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/ask-emil/metadata.json",
   "bundleHash": "sha256-ec3b269ad29306aa09a075295a7e204112c682deb7685f20f93ae3751c28af84",
   "merkleLeaf": "sha256-bce1a7ca36d23cc6785f0d677b7f53c1b4da36d5ed02c89db666eb5323f69700",
   "files": [
@@ -19,7 +19,7 @@
       "sha256": "sha256-b14d6fec27af1ce59e48c5444520c08abc3ae90e93e1843e19ca382512ac6233"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

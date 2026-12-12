@@ -3,8 +3,8 @@
   "slug": "helius-skills/helius-phantom",
   "name": "helius-phantom",
   "description": "Build frontend Solana applications with Phantom Connect SDK and Helius infrastructure. Covers React, React Native, and browser SDK integration, transaction signing via Helius Sender, API key proxying, token gating, NFT minting, crypto payments, real-time updates, and secure frontend architecture.",
-  "source": "https://skills.x402agent.io/api/skills/helius-skills/helius-phantom/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/helius-skills/helius-phantom/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/helius-skills/helius-phantom/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/helius-skills/helius-phantom/metadata.json",
   "bundleHash": "sha256-e34855a72408ca0cbc0aead9f23a68d52665ae17bc128cb3a926fe6f5904c5d2",
   "merkleLeaf": "sha256-253d2bbcb12f1942f57b849ab7b850ab60871ea75f54581bd5f47253265ad77e",
   "files": [
@@ -99,7 +99,7 @@
       "sha256": "sha256-504f29414aa0c1231c08c1be30cba4d64d4a7ab2dca53156cd4b3ee8c3e68ce7"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

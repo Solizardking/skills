@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "skill-verification/v1",
+  "slug": "lean-prover-service",
+  "name": "lean-prover-service",
+  "description": "Use the Lean prover service at prover.clawdcompute.us (open access) and the lean-prover CLI — POST /v1/verify to kernel-check Lean statements and whole files under the pinned v4.36.0 toolchain with a kernel axiom audit, POST /v1/prove to fill sorry holes through the verify-gated prover loop, and report verdicts under the claim ceiling \"formally verified under documented assumptions\".",
+  "source": "https://skills.lean.trading/api/skills/lean-prover-service/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/lean-prover-service/metadata.json",
+  "bundleHash": "sha256-9ca75b0bb930205fb9aaea4f4f8ae051b9a4b20f736ad597800c4a735055eb13",
+  "merkleLeaf": "sha256-ff20a274a22c9aa3f9131ddae993d3f1429e5d17ff70d948df69dafbcdb971f3",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 7120,
+      "sha256": "sha256-bd44c478f6ce4d486ead1de728eb584ab9d8ffab137741d3f7b45349b4fa1c03"
+    }
+  ],
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
+  "solana": {
+    "cluster": "mainnet-beta",
+    "status": "anchor-ready",
+    "registryProgramId": null,
+    "registryPda": null
+  }
+}

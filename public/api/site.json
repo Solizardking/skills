@@ -1,8 +1,8 @@
 {
-  "name": "Skill Hub — skills.x402.wtf",
-  "url": "https://skills.x402agent.io",
+  "name": "Skill Hub — skills.lean.trading",
+  "url": "https://skills.lean.trading",
   "aliases": [
-    "https://skills.x402agent.io",
+    "https://skills.lean.trading",
     "https://hub.x402agent.io",
     "https://skills.x402agent.io",
     "https://hub.x402agent.io",
@@ -14,11 +14,11 @@
     "skills": "https://cheshireterminal.ai/skills",
     "skillsStore": "https://cheshireterminal.ai/skills-store"
   },
-  "generatedAt": "1970-01-01T00:00:00.000Z",
-  "totalSkills": 645,
+  "generatedAt": "2026-12-12T23:20:52.914Z",
+  "totalSkills": 647,
   "categories": {
     "Solana / Blockchain": 157,
-    "Dev Tools / Agents": 87,
+    "Dev Tools / Agents": 88,
     "Google / Ads": 11,
     "Google / Analytics": 2,
     "Google / Cloud": 56,
@@ -26,7 +26,7 @@
     "Local / Web Services": 9,
     "Media / Devices": 24,
     "Productivity / Messaging": 23,
-    "Utilities": 47
+    "Utilities": 48
   },
   "featured": {
     "solana": [
@@ -62,19 +62,19 @@
     ]
   },
   "endpoints": {
-    "ui": "https://skills.x402agent.io/skills",
-    "catalog": "https://skills.x402agent.io/api/skills.json",
-    "catalogIndex": "https://skills.x402agent.io/api/skills",
-    "monetization": "https://skills.x402agent.io/api/monetization.json",
-    "commerceKitIntegration": "https://skills.x402agent.io/integrations/commerce-kit-payment-button.tsx",
-    "skillMetadata": "https://skills.x402agent.io/api/skills/{skill}/metadata.json",
-    "skillSource": "https://skills.x402agent.io/api/skills/{skill}/SKILL.md",
-    "skillVerification": "https://skills.x402agent.io/api/skills/{skill}/verification.json",
-    "onchainRegistry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
-    "submissions": "https://skills.x402agent.io/api/submissions.json",
-    "onchainSummary": "https://skills.x402agent.io/api/onchain.json",
-    "publish": "https://skills.x402agent.io/publish",
-    "submissionsUi": "https://skills.x402agent.io/submissions"
+    "ui": "https://skills.lean.trading/skills",
+    "catalog": "https://skills.lean.trading/api/skills.json",
+    "catalogIndex": "https://skills.lean.trading/api/skills",
+    "monetization": "https://skills.lean.trading/api/monetization.json",
+    "commerceKitIntegration": "https://skills.lean.trading/integrations/commerce-kit-payment-button.tsx",
+    "skillMetadata": "https://skills.lean.trading/api/skills/{skill}/metadata.json",
+    "skillSource": "https://skills.lean.trading/api/skills/{skill}/SKILL.md",
+    "skillVerification": "https://skills.lean.trading/api/skills/{skill}/verification.json",
+    "onchainRegistry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
+    "submissions": "https://skills.lean.trading/api/submissions.json",
+    "onchainSummary": "https://skills.lean.trading/api/onchain.json",
+    "publish": "https://skills.lean.trading/publish",
+    "submissionsUi": "https://skills.lean.trading/submissions"
   },
   "skillsSh": {
     "install": "npx skills add Solizardking/skillhub",
@@ -83,8 +83,8 @@
   "verification": {
     "chain": "solana",
     "status": "anchor-ready",
-    "merkleRoot": "sha256-152eba8500697e52136a32aaf131b0a4e6f2d1919ffa4647f75caf00361e343a",
-    "catalogHash": "sha256-3021b1ccd45299191425c575977c21f81e62ca7de2be56252b804f2100a3cf5a"
+    "merkleRoot": "sha256-007007f478efa7d93da9a73a3f8b9a51369c4f63bf8580394087817dc614131e",
+    "catalogHash": "sha256-6b9920c1c1c16a8116d955ec2b791741a74d4b9879a273960478b806c3079126"
   },
   "monetization": {
     "onchain": "Solana Pay tip URI per skill card",

@@ -3,8 +3,8 @@
   "slug": "skills-store",
   "name": "skills-store",
   "description": "Cheshire Skills Store index — curated Agent Skills packages for Cheshire Terminal (API, PostHog, Google Agent Registry, Skill Hub onchain, Stripe, Solana common errors, NOXA) plus the community skills collection. Use when installing store skills, browsing the store catalog, or wiring cheshireterminal.ai/skills-store.",
-  "source": "https://skills.x402agent.io/api/skills/skills-store/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/skills-store/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/skills-store/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/skills-store/metadata.json",
   "bundleHash": "sha256-1549050dd48b6d45bf3ed2908953d9796981f3794e0546c60d9140872dd52045",
   "merkleLeaf": "sha256-f4f841629771c1aaa2e7fb8b330453920b073507938e4772726d076fc12bcfc6",
   "files": [
@@ -54,7 +54,7 @@
       "sha256": "sha256-f71d79a7b07695695e9a43d3d0208d1fa9a5c223a12052f2f96fcdc6c13c2018"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

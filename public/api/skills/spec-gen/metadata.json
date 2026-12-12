@@ -1,0 +1,7 @@
+{
+  "slug": "spec-gen",
+  "name": "spec-gen",
+  "description": "Generate an Aristotle-style SPEC.md for a Rust file or crate with the specgen pipeline — ingest the sources, draft numbered properties in the house format (plain statement, Lean statement skeleton, covered region, stated contracts), compile-check every Lean statement against the prover, and emit a spec whose claim ceiling is compile-checked statements, never proved properties.",
+  "category": "Utilities",
+  "skill": "/api/skills/spec-gen/SKILL.md"
+}

@@ -3,8 +3,8 @@
   "slug": "review-animations",
   "name": "review-animations",
   "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
-  "source": "https://skills.x402agent.io/api/skills/review-animations/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/review-animations/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/review-animations/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/review-animations/metadata.json",
   "bundleHash": "sha256-7e987c17594a235089c3e07b2f9e88a550edc435689114e5c04363b4ab9b0141",
   "merkleLeaf": "sha256-09c802a207b97cd9dca65b7193cad682425d5ed9306f72b72488dc7b3dd4a2cb",
   "files": [
@@ -24,7 +24,7 @@
       "sha256": "sha256-2d2c28e9fe98dd55a879bafa1684827c812eb31f6b63fe578141d3978ddc664e"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

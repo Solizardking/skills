@@ -1,0 +1,7 @@
+{
+  "slug": "lean-prover-service",
+  "name": "lean-prover-service",
+  "description": "Use the Lean prover service at prover.clawdcompute.us (open access) and the lean-prover CLI — POST /v1/verify to kernel-check Lean statements and whole files under the pinned v4.36.0 toolchain with a kernel axiom audit, POST /v1/prove to fill sorry holes through the verify-gated prover loop, and report verdicts under the claim ceiling \"formally verified under documented assumptions\".",
+  "category": "Dev Tools / Agents",
+  "skill": "/api/skills/lean-prover-service/SKILL.md"
+}

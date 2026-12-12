@@ -1,29 +1,29 @@
 {
   "schemaVersion": "onchain-skill-registry/v1",
   "name": "Onchain AI Skill Hub",
-  "url": "https://skills.x402agent.io",
-  "generatedAt": "1970-01-01T00:00:00.000Z",
+  "url": "https://skills.lean.trading",
+  "generatedAt": "2026-12-12T23:20:52.891Z",
   "chain": "solana",
   "cluster": "mainnet-beta",
   "status": "anchor-ready",
   "hashAlgorithm": "sha256",
-  "totalSkills": 645,
-  "catalogHash": "sha256-3021b1ccd45299191425c575977c21f81e62ca7de2be56252b804f2100a3cf5a",
-  "merkleRoot": "sha256-152eba8500697e52136a32aaf131b0a4e6f2d1919ffa4647f75caf00361e343a",
+  "totalSkills": 647,
+  "catalogHash": "sha256-6b9920c1c1c16a8116d955ec2b791741a74d4b9879a273960478b806c3079126",
+  "merkleRoot": "sha256-007007f478efa7d93da9a73a3f8b9a51369c4f63bf8580394087817dc614131e",
   "solana": {
     "registryProgramId": null,
     "registryPda": null,
     "authority": null,
     "seedHint": [
       "skill-registry",
-      "skills.x402agent.io"
+      "skills.lean.trading"
     ],
     "instruction": "Anchor this merkleRoot and catalogHash in a Solana registry account controlled by the hub authority."
   },
   "endpoints": {
-    "catalog": "https://skills.x402agent.io/api/skills.json",
-    "skillVerification": "https://skills.x402agent.io/api/skills/{skill}/verification.json",
-    "skillSource": "https://skills.x402agent.io/api/skills/{skill}/SKILL.md"
+    "catalog": "https://skills.lean.trading/api/skills.json",
+    "skillVerification": "https://skills.lean.trading/api/skills/{skill}/verification.json",
+    "skillSource": "https://skills.lean.trading/api/skills/{skill}/SKILL.md"
   },
   "skills": [
     {
@@ -2302,6 +2302,17 @@
       "fileCount": 1,
       "metadata": "/api/skills/index-bot/metadata.json",
       "verification": "/api/skills/index-bot/verification.json"
+    },
+    {
+      "slug": "lean-prover-service",
+      "name": "lean-prover-service",
+      "description": "Use the Lean prover service at prover.clawdcompute.us (open access) and the lean-prover CLI — POST /v1/verify to kernel-check Lean statements and whole files under the pinned v4.36.0 toolchain with a kernel axiom audit, POST /v1/prove to fill sorry holes through the verify-gated prover loop, and report verdicts under the claim ceiling \"formally verified under documented assumptions\".",
+      "category": "Dev Tools / Agents",
+      "bundleHash": "sha256-9ca75b0bb930205fb9aaea4f4f8ae051b9a4b20f736ad597800c4a735055eb13",
+      "merkleLeaf": "sha256-ff20a274a22c9aa3f9131ddae993d3f1429e5d17ff70d948df69dafbcdb971f3",
+      "fileCount": 1,
+      "metadata": "/api/skills/lean-prover-service/metadata.json",
+      "verification": "/api/skills/lean-prover-service/verification.json"
     },
     {
       "slug": "learn-taste",
@@ -7065,6 +7076,17 @@
       "fileCount": 1,
       "metadata": "/api/skills/shadcn/metadata.json",
       "verification": "/api/skills/shadcn/verification.json"
+    },
+    {
+      "slug": "spec-gen",
+      "name": "spec-gen",
+      "description": "Generate an Aristotle-style SPEC.md for a Rust file or crate with the specgen pipeline — ingest the sources, draft numbered properties in the house format (plain statement, Lean statement skeleton, covered region, stated contracts), compile-check every Lean statement against the prover, and emit a spec whose claim ceiling is compile-checked statements, never proved properties.",
+      "category": "Utilities",
+      "bundleHash": "sha256-46f2d9dd3470d1c8fefd9309052dfd34127f520a8fabe5676b7e6eb6a94bfd88",
+      "merkleLeaf": "sha256-65bf7fd22a413ce0e5981359e10df822624f2dc424644d6af5fc8013a65670a4",
+      "fileCount": 1,
+      "metadata": "/api/skills/spec-gen/metadata.json",
+      "verification": "/api/skills/spec-gen/verification.json"
     },
     {
       "slug": "swap-integration",

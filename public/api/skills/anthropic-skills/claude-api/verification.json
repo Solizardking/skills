@@ -3,8 +3,8 @@
   "slug": "anthropic-skills/claude-api",
   "name": "claude-api",
   "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.anthropic.*`, `[1m]`); the user asks about an LLM (pricing/model choice/limits/caching) — never answer from memory; OR the task is LLM-shaped with provider unstated (agent/MCP/tool-definition/multi-agent/RAG/LLM-judge/computer-use; generate/summarize/extract/classify/rewrite/converse over NL; debugging refusals/cutoffs/streaming/tool-calls/tokens). SKIP only when another provider is being worked on (overrides all triggers): OpenAI/GPT/Gemini/Llama/Mistral/Cohere/Ollama named in the query; OR `grep -rE 'openai|langchain_openai|google.generativeai|genai|mistralai|cohere|ollama'` over the project hits (run this grep FIRST if no provider named — don't Read the file).",
-  "source": "https://skills.x402agent.io/api/skills/anthropic-skills/claude-api/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/anthropic-skills/claude-api/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/anthropic-skills/claude-api/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/anthropic-skills/claude-api/metadata.json",
   "bundleHash": "sha256-084cd9e9617c36274e7134a3db93d571c7b40b0a1290ff393d761397da0a4d2b",
   "merkleLeaf": "sha256-952002c171b3778df6792ab3473783cdb8dc411a038883cf8a0a48dab997facb",
   "files": [
@@ -19,7 +19,7 @@
       "sha256": "sha256-1d08b3be1c02b6bd2d8c966b1645e234fbb36454d2dd4cbd39802d2f321bd0f4"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

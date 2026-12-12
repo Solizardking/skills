@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "skill-verification/v1",
+  "slug": "spec-gen",
+  "name": "spec-gen",
+  "description": "Generate an Aristotle-style SPEC.md for a Rust file or crate with the specgen pipeline — ingest the sources, draft numbered properties in the house format (plain statement, Lean statement skeleton, covered region, stated contracts), compile-check every Lean statement against the prover, and emit a spec whose claim ceiling is compile-checked statements, never proved properties.",
+  "source": "https://skills.lean.trading/api/skills/spec-gen/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/spec-gen/metadata.json",
+  "bundleHash": "sha256-46f2d9dd3470d1c8fefd9309052dfd34127f520a8fabe5676b7e6eb6a94bfd88",
+  "merkleLeaf": "sha256-65bf7fd22a413ce0e5981359e10df822624f2dc424644d6af5fc8013a65670a4",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 6120,
+      "sha256": "sha256-a90a3ea28e6ed275431d9e8e42b36715c782b85c105e0d8f0240cf8a23806b8e"
+    }
+  ],
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
+  "solana": {
+    "cluster": "mainnet-beta",
+    "status": "anchor-ready",
+    "registryProgramId": null,
+    "registryPda": null
+  }
+}

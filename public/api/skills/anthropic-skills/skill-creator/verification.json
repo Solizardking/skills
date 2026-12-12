@@ -3,8 +3,8 @@
   "slug": "anthropic-skills/skill-creator",
   "name": "anthropic-skill-creator",
   "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
-  "source": "https://skills.x402agent.io/api/skills/anthropic-skills/skill-creator/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/anthropic-skills/skill-creator/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/anthropic-skills/skill-creator/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/anthropic-skills/skill-creator/metadata.json",
   "bundleHash": "sha256-0a7c6985488afb393ca9cffa8a0b1a7661ad2008484cc7043b3a6dd8d738fca8",
   "merkleLeaf": "sha256-642cfec392d028e49abd785a6a212a196d222dfffdd644ef7d7ebd714109644a",
   "files": [
@@ -89,7 +89,7 @@
       "sha256": "sha256-127509d15e662fa862ed430b68bfcd4b68ff873528700b9f6447bcb992ecbe94"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

@@ -3,8 +3,8 @@
   "slug": "openclawd-clawd-code-skill-main",
   "name": "clawd-code-skill",
   "description": "Control Clawd Code via MCP protocol. Trigger with \"plan\" to write a precise execution plan then feed it to Clawd Code. Also supports direct commands, persistent sessions, agent teams, and advanced tool control.",
-  "source": "https://skills.x402agent.io/api/skills/openclawd-clawd-code-skill-main/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/openclawd-clawd-code-skill-main/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/openclawd-clawd-code-skill-main/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/openclawd-clawd-code-skill-main/metadata.json",
   "bundleHash": "sha256-ea466a92d520375074b65ed7ed68561fcab36eac38a102827926f2da0df3f66e",
   "merkleLeaf": "sha256-a160bf10afbd1e4f3df9b491f87616d4ac1c2096e1ff9859bc17d9da79d9a8de",
   "files": [
@@ -44,7 +44,7 @@
       "sha256": "sha256-473cf46753e92843a8663913427c0f1702f5244735352c95c8f0f3b0d2c0eb2e"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

@@ -3,8 +3,8 @@
   "slug": "google/cloud/gke-upgrades",
   "name": "gke-upgrades",
   "description": "Plans, executes, and validates Google Kubernetes Engine (GKE) cluster upgrades and maintenance operations for both Standard and Autopilot clusters. Produces upgrade plans, pre/post-upgrade checklists, maintenance runbooks with gcloud commands, release channel strategy, and troubleshooting guides. Handles node pool upgrade strategies (surge, blue-green), version compatibility, PDB management, and workload-specific concerns (stateful, GPU, operators). Use this skill whenever the user mentions GKE upgrades, Kubernetes version bumps, node pool maintenance, GKE patching, cluster version management, release channel selection, maintenance windows, surge upgrades, stuck upgrades, or any GKE lifecycle management task — even casual mentions like \"we need to upgrade our clusters\" or \"plan our next GKE maintenance\" or \"our upgrade is stuck.\" Don't use for GKE cluster creation, application onboarding, general networking/routing setup, or security policy configurations (use gke-basics or relevant GKE skills instead).",
-  "source": "https://skills.x402agent.io/api/skills/google/cloud/gke-upgrades/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/google/cloud/gke-upgrades/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/google/cloud/gke-upgrades/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/google/cloud/gke-upgrades/metadata.json",
   "bundleHash": "sha256-03b2d1c5bda28281a4d46a2e8ea616c8c897c641125a73df91235efa47be3efa",
   "merkleLeaf": "sha256-eef16108fe6f0bb3ea10e6e45ccabcbfb0738114ed2c7d25e702a62b7a75b4c4",
   "files": [
@@ -29,7 +29,7 @@
       "sha256": "sha256-bce60631ed9d1bced03522e209ccef8f07d62ef01ec91cc984c93d67244d5943"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

@@ -3,8 +3,8 @@
   "slug": "anthropic-skills/pdf",
   "name": "pdf",
   "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
-  "source": "https://skills.x402agent.io/api/skills/anthropic-skills/pdf/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/anthropic-skills/pdf/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/anthropic-skills/pdf/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/anthropic-skills/pdf/metadata.json",
   "bundleHash": "sha256-e54f0c45fc5f7f179bbf69be86bb8d16ee4fdee69fa82bbf11fbc2b4049ecd03",
   "merkleLeaf": "sha256-8cd62484524bae40152b626918273c5ca336eaf246d40273b8bb1fb6883f0a21",
   "files": [
@@ -69,7 +69,7 @@
       "sha256": "sha256-9f78b8359fbd4943ad260a7a1e436e5a96503406d6c34e99f69223d647d85b9c"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

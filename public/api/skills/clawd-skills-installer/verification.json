@@ -3,8 +3,8 @@
   "slug": "clawd-skills-installer",
   "name": "clawd-skills-installer",
   "description": "Install and make Clawd, Cheshire Terminal, Solizardking, Vercel, and eve agent skills available to local coding agents. Use when a user asks to add all skills, install this repo with npx github, install into ~/.agents/skills, ~/.codex/skills, ~/.claude/skills, or an eve project's agent/skills directory.",
-  "source": "https://skills.x402agent.io/api/skills/clawd-skills-installer/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/clawd-skills-installer/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/clawd-skills-installer/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/clawd-skills-installer/metadata.json",
   "bundleHash": "sha256-2443be0c5264466965ed6b3f605bb9ae859bbe8e13f78695223dc3ed181731cf",
   "merkleLeaf": "sha256-2c424f54edea3f560ce2d78fa9ad3ed15fa9485066bc1e4394f28b55d516251d",
   "files": [
@@ -19,7 +19,7 @@
       "sha256": "sha256-41768501373651462d34178bed5f1669db47a6a2034b719a66ffe0d502b5e805"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

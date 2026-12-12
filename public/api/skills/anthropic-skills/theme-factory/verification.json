@@ -3,8 +3,8 @@
   "slug": "anthropic-skills/theme-factory",
   "name": "theme-factory",
   "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
-  "source": "https://skills.x402agent.io/api/skills/anthropic-skills/theme-factory/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/anthropic-skills/theme-factory/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/anthropic-skills/theme-factory/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/anthropic-skills/theme-factory/metadata.json",
   "bundleHash": "sha256-a2db1524f020a7bc5fdc55f0fab302b34fd56d3bb28fd3c3816b494d729a589e",
   "merkleLeaf": "sha256-a53d4e8648dfc0ecbc1ef92894a0ba9336ad951447ed34feab76b744b8336ce8",
   "files": [
@@ -19,7 +19,7 @@
       "sha256": "sha256-c35893e221e28895c52143cc11bf30e41a44817796b39d4b15727dadc9796552"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

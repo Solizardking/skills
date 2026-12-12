@@ -3,8 +3,8 @@
   "slug": "prototype",
   "name": "prototype",
   "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.",
-  "source": "https://skills.x402agent.io/api/skills/prototype/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/prototype/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/prototype/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/prototype/metadata.json",
   "bundleHash": "sha256-a00b34b19947fd76a903b445c20df870f52c4dac67132d457139e907719db9e1",
   "merkleLeaf": "sha256-0c826aebde41974b11e3a92db051f3e8bc697f51c24ac5888d4b259aab405bde",
   "files": [
@@ -24,7 +24,7 @@
       "sha256": "sha256-30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

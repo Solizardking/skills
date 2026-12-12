@@ -3,8 +3,8 @@
   "slug": "helius-skills/helius",
   "name": "helius",
   "description": "Build Solana applications with Helius infrastructure. Covers transaction sending (Sender), asset/NFT queries (DAS API), real-time streaming (WebSockets, Laserstream), event pipelines (webhooks), priority fees, wallet analysis, and agent onboarding.",
-  "source": "https://skills.x402agent.io/api/skills/helius-skills/helius/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/helius-skills/helius/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/helius-skills/helius/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/helius-skills/helius/metadata.json",
   "bundleHash": "sha256-b33c2e54416177e12d4805753a6a0477e247f3eaf95640cdd0a923ec8206bd5a",
   "merkleLeaf": "sha256-b49215a67ef95e36517563c18386f5162768379a13d86b7806e4d16ad5c9f64e",
   "files": [
@@ -69,7 +69,7 @@
       "sha256": "sha256-b32a441f8f0bc6b5374ca6ce647057a0c5fbe2f8155621b085b48f08701709b4"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

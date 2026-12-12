@@ -3,8 +3,8 @@
   "slug": "pump-fun/create-coin",
   "name": "create-coin",
   "description": "Create coins on pump.fun — standard create with initial buy. Prefer runnable Node scripts in this skill folder; use @pump-fun/pump-sdk for custom integrations.",
-  "source": "https://skills.x402agent.io/api/skills/pump-fun/create-coin/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/pump-fun/create-coin/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/pump-fun/create-coin/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/pump-fun/create-coin/metadata.json",
   "bundleHash": "sha256-c47b97d8ece0b1f6d539ecdb8ed35a777fa0d27b20c711ef7dc713fecd5cc72d",
   "merkleLeaf": "sha256-9c3b79cb620455f4bcbc0557ed088d2c2e3be2e50663894f6158c7476c6bfb39",
   "files": [
@@ -79,7 +79,7 @@
       "sha256": "sha256-bf5581c14872df3c67b95551a862879c3d83503a85de349de0b1b7cd8a086e65"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

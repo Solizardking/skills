@@ -3,8 +3,8 @@
   "slug": "emil-design-eng",
   "name": "emil-design-eng",
   "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits.",
-  "source": "https://skills.x402agent.io/api/skills/emil-design-eng/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/emil-design-eng/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/emil-design-eng/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/emil-design-eng/metadata.json",
   "bundleHash": "sha256-56b9530fe935adebbe498ec565778c4cc6659927e065f75f21db675d83cf319c",
   "merkleLeaf": "sha256-3396a726ef8b1f2e4e45efb9d048a318a2bb513b832b31f87262b8623978e42d",
   "files": [
@@ -19,7 +19,7 @@
       "sha256": "sha256-cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

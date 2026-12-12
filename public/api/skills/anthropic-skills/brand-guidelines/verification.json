@@ -3,8 +3,8 @@
   "slug": "anthropic-skills/brand-guidelines",
   "name": "brand-guidelines",
   "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
-  "source": "https://skills.x402agent.io/api/skills/anthropic-skills/brand-guidelines/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/anthropic-skills/brand-guidelines/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/anthropic-skills/brand-guidelines/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/anthropic-skills/brand-guidelines/metadata.json",
   "bundleHash": "sha256-8ec9e571ac1bf961609d7bdc3726b88997b2bf4b342ffa05361e8d4606878977",
   "merkleLeaf": "sha256-fa4f58e8dce1e336e76219be12a0c677a5d4a90092a6a7d57a71105a05320873",
   "files": [
@@ -19,7 +19,7 @@
       "sha256": "sha256-1120b3769e2985cefb3d25be981b1f914abeba57ae079b83c20c666c164fa9fe"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

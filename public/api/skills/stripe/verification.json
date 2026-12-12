@@ -3,8 +3,8 @@
   "slug": "stripe",
   "name": "stripe",
   "description": "Install and use the official Stripe Claude Code plugin (stripe@claude-plugins-official), connect Stripe MCP (mcp.stripe.com), and implement modern Stripe payments with Checkout Sessions, PaymentIntents, SetupIntents, and Billing — never legacy Charges. Use when building Stripe checkout, subscriptions, webhooks, Connect, restricted keys, test cards, or running /plugin install stripe@claude-plugins-official / /explain-error / /test-cards.",
-  "source": "https://skills.x402agent.io/api/skills/stripe/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/stripe/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/stripe/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/stripe/metadata.json",
   "bundleHash": "sha256-8a84a924bc20644d09710aa4c9ab695bc39ea7bd4888ce786ea8d0c739b44ab5",
   "merkleLeaf": "sha256-1be28ca6de92f74620260b1f21d93d3823001104eeaeddc4107aec042cc91092",
   "files": [
@@ -29,7 +29,7 @@
       "sha256": "sha256-a5d11b4487963fef09da12d6e239fc0ecad47e940af43c88abee477fba72a272"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

@@ -3,8 +3,8 @@
   "slug": "anthropic-skills/mcp-builder",
   "name": "mcp-builder",
   "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
-  "source": "https://skills.x402agent.io/api/skills/anthropic-skills/mcp-builder/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/anthropic-skills/mcp-builder/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/anthropic-skills/mcp-builder/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/anthropic-skills/mcp-builder/metadata.json",
   "bundleHash": "sha256-11b3141507089f0a5b54220da101b8b1113c8fef8663d83f0e587c599d2a5151",
   "merkleLeaf": "sha256-881433b9d74cd19fa8e35680d97480a07aa0bbfb6ed7b73806961b01eb52db59",
   "files": [
@@ -39,7 +39,7 @@
       "sha256": "sha256-0f4592dcb53cf2b5d6b7febee6b4152018b565551a1c29e3c612f57b218ab295"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

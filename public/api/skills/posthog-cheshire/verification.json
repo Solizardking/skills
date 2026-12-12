@@ -3,8 +3,8 @@
   "slug": "posthog-cheshire",
   "name": "posthog-cheshire",
   "description": "Instrument and operate PostHog analytics for Cheshire Terminal (US cloud project 473072). Use when wiring posthog-js / posthog-node, cookieless privacy opt-in, wallet identify on SIWS, session replay, product events (wallet_connected, pump/dbc launches, agents, staking), or verifying capture to us.i.posthog.com.",
-  "source": "https://skills.x402agent.io/api/skills/posthog-cheshire/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/posthog-cheshire/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/posthog-cheshire/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/posthog-cheshire/metadata.json",
   "bundleHash": "sha256-dcd0890d8ea683c1af92b90022c9e23ef09a9e89c0033b6be11c063d6b3b5722",
   "merkleLeaf": "sha256-5af1349378b4359189b7229bf63b4dc45c978f1f4d3eaaad64cc5c0c4958fa4f",
   "files": [
@@ -29,7 +29,7 @@
       "sha256": "sha256-9e02861bcd027d3e9c960fa329f371291372696fc49c4f022cc45eb3a15b8e51"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

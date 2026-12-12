@@ -3,8 +3,8 @@
   "slug": "apple-design",
   "name": "apple-design",
   "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces.",
-  "source": "https://skills.x402agent.io/api/skills/apple-design/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/apple-design/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/apple-design/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/apple-design/metadata.json",
   "bundleHash": "sha256-4b86ea9a19aca3cbf8c3402ab3b34b0c22ee62761869984870bd429510603cde",
   "merkleLeaf": "sha256-97226ea5e1258c6a65abd8f6b9a80b201854c8cb8649adc94076fb34a6414c9e",
   "files": [
@@ -19,7 +19,7 @@
       "sha256": "sha256-7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

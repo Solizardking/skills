@@ -3,8 +3,8 @@
   "slug": "clawd-pump-agent-skills/skills/rug-check",
   "name": "rug-check",
   "description": "Solana token safety diligence: mint/freeze authority, LP lock/burn, top-holder concentration, RugCheck score. Read-only — run before swapping into or launching alongside any token.",
-  "source": "https://skills.x402agent.io/api/skills/clawd-pump-agent-skills/skills/rug-check/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/clawd-pump-agent-skills/skills/rug-check/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/clawd-pump-agent-skills/skills/rug-check/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/clawd-pump-agent-skills/skills/rug-check/metadata.json",
   "bundleHash": "sha256-5fb36f388637be94442eb9f816e0a800c79c25ae7bf69dceba9003599efa1bf8",
   "merkleLeaf": "sha256-ad49432014506fa055dea61b09f77d6d66e6b7ac93e788109ec217306b67d4fe",
   "files": [
@@ -24,7 +24,7 @@
       "sha256": "sha256-065fd8c1b75140a66544ebfc0bddf8d290f2196b110be21997bdfc88222cbcf7"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

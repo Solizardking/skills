@@ -3,8 +3,8 @@
   "slug": "improve-animations",
   "name": "improve-animations",
   "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff.",
-  "source": "https://skills.x402agent.io/api/skills/improve-animations/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/improve-animations/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/improve-animations/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/improve-animations/metadata.json",
   "bundleHash": "sha256-ee15f8f46644578d3865f471ff8eb2930944f6b0ec9e8db5281d32d37d19aa11",
   "merkleLeaf": "sha256-f7a0a797c6637551321191640d376b6115f0966cf51ad81532779a815faf37c6",
   "files": [
@@ -29,7 +29,7 @@
       "sha256": "sha256-632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

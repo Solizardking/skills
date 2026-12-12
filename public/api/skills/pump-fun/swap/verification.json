@@ -3,8 +3,8 @@
   "slug": "pump-fun/swap",
   "name": "swap",
   "description": "Buy and sell tokens on pump.fun bonding curve and pump swap AMM pool, and query SOL/token balances. Prefer runnable Node scripts in this skill folder; use @pump-fun/pump-sdk and @pump-fun/pump-swap-sdk for custom integrations.",
-  "source": "https://skills.x402agent.io/api/skills/pump-fun/swap/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/pump-fun/swap/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/pump-fun/swap/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/pump-fun/swap/metadata.json",
   "bundleHash": "sha256-18290abb82ec5aef7110039c7335fd48597ac2cafaa31a82be62a78835507ae1",
   "merkleLeaf": "sha256-2f3d535089013d2029f2e728b147a95bb34fa757e450394ea057f977143ba2f0",
   "files": [
@@ -94,7 +94,7 @@
       "sha256": "sha256-590e59177bfc598825bd5b8c574ee755940767d0e7ad9a77acb085a84590f5af"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

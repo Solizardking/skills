@@ -3,8 +3,8 @@
   "slug": "anthropic-skills/algorithmic-art",
   "name": "algorithmic-art",
   "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
-  "source": "https://skills.x402agent.io/api/skills/anthropic-skills/algorithmic-art/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/anthropic-skills/algorithmic-art/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/anthropic-skills/algorithmic-art/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/anthropic-skills/algorithmic-art/metadata.json",
   "bundleHash": "sha256-6dbfcb0c9ffcca9564858363055e6918606cd4a75582302a52ea46f400dee754",
   "merkleLeaf": "sha256-9b97c62baa70c91014459553b98cdcfc77b9bfbaf71f121386482cf1ace71b00",
   "files": [
@@ -19,7 +19,7 @@
       "sha256": "sha256-3bc4092c09804853186524c826bc0621b940bb6122c05b84496dff95388e6eef"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

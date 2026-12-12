@@ -3,8 +3,8 @@
   "slug": "skill-creator",
   "name": "skill-creator",
   "description": "Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.",
-  "source": "https://skills.x402agent.io/api/skills/skill-creator/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/skill-creator/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/skill-creator/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/skill-creator/metadata.json",
   "bundleHash": "sha256-2b6aa1b547fa364415e98da47296d5d861ad49fcb5a72425b11f98920734efd0",
   "merkleLeaf": "sha256-e4639be17929f0ff14fec8bae76b34faaaab7d8cf0a427c237d2845051842aa8",
   "files": [
@@ -34,7 +34,7 @@
       "sha256": "sha256-4afbad1d930d98a0610f09bbf810f8a49de7b3187a7050d7974c3b600ae83c90"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",

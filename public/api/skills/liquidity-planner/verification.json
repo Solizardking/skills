@@ -3,8 +3,8 @@
   "slug": "liquidity-planner",
   "name": "liquidity-planner",
   "description": "This skill should be used when the user asks to \"provide liquidity\", \"create LP position\", \"add liquidity to pool\", \"become a liquidity provider\", \"create v3 position\", \"create v4 position\", \"concentrated liquidity\", \"set price range\", or mentions providing liquidity, LP positions, or liquidity pools on Uniswap. Generates deep links to create positions in the Uniswap interface.",
-  "source": "https://skills.x402agent.io/api/skills/liquidity-planner/SKILL.md",
-  "metadata": "https://skills.x402agent.io/api/skills/liquidity-planner/metadata.json",
+  "source": "https://skills.lean.trading/api/skills/liquidity-planner/SKILL.md",
+  "metadata": "https://skills.lean.trading/api/skills/liquidity-planner/metadata.json",
   "bundleHash": "sha256-8144d90eb084b75a700dcf91520fe7c6b7624e611e928d56e44ec5138e421c1d",
   "merkleLeaf": "sha256-0456196cd6652281dd458d22b06cd1ffebbacd26d2a93514a2025d7d66fe54de",
   "files": [
@@ -24,7 +24,7 @@
       "sha256": "sha256-4452d64f1f3473fe88b0885cd5c9a450b3e13bcd5bbc480706427bd3092f4761"
     }
   ],
-  "registry": "https://skills.x402agent.io/.well-known/onchain-skill-registry.json",
+  "registry": "https://skills.lean.trading/.well-known/onchain-skill-registry.json",
   "solana": {
     "cluster": "mainnet-beta",
     "status": "anchor-ready",
