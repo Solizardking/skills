@@ -14,7 +14,7 @@ const CHECK = process.argv.includes("--check");
 const SITE_URL =
   process.env.SKILLHUB_SITE_URL ||
   process.env.SKILLS_URL ||
-  "https://skills.x402agent.io";
+  "https://skills.lean.trading";
 const HUB_PORTAL_URL =
   process.env.HUB_URL ||
   process.env.X402_HUB_URL ||
@@ -1157,7 +1157,7 @@ function renderOnchainRegistry(catalog, verifications) {
     schemaVersion: "onchain-skill-registry/v1",
     name: "Onchain AI Skill Hub",
     url: SITE_URL,
-    generatedAt: "1970-01-01T00:00:00.000Z",
+    generatedAt: new Date().toISOString(),
     chain: "solana",
     cluster: "mainnet-beta",
     status: "anchor-ready",
@@ -1220,14 +1220,14 @@ function toBuffer(value) {
 
 function renderSiteManifest(catalog, registry) {
   return {
-    name: "Skill Hub — skills.x402.wtf",
+    name: "Skill Hub — skills.lean.trading",
     url: SITE_URL,
     aliases: SITE_ALIASES,
     cheshire: {
       skills: "https://cheshireterminal.ai/skills",
       skillsStore: "https://cheshireterminal.ai/skills-store",
     },
-    generatedAt: "1970-01-01T00:00:00.000Z",
+    generatedAt: new Date().toISOString(),
     totalSkills: catalog.length,
     categories: Object.fromEntries(groupByCategory(catalog).map(([category, skills]) => [category, skills.length])),
     featured: {
@@ -1305,7 +1305,7 @@ function renderMonetizationConfig(catalog) {
 
   return {
     schemaVersion: "skillhub-monetization/v1",
-    generatedAt: "1970-01-01T00:00:00.000Z",
+    generatedAt: new Date().toISOString(),
     commerceKit: {
       package: "@solana-commerce/kit",
       component: "PaymentButton",
