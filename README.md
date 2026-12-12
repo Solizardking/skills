@@ -16,6 +16,16 @@ Install this standalone repository with the skills CLI:
 npx skills add Solizardking/skills
 ```
 
+## MagicBlock developer skill
+
+The separate [MagicBlock discovery skill](skills/magicblock/SKILL.md) connects coding agents to the official [MagicBlock Dev Skill](https://github.com/magicblock-labs/magicblock-dev-skill), documentation search, and the [LEAN Skill Hub catalog](https://github.com/Solizardking/skillhub-main/tree/main/skills/magicblock). The CoinGecko root skill remains unchanged.
+
+```bash
+npx skills add https://github.com/magicblock-labs/magicblock-dev-skill
+```
+
+Browse the [LEAN MagicBlock skill](https://skills.lean.trading/api/skills/magicblock/SKILL.md) for catalog guidance.
+
 ## Installation
 
 ### Coding Agents
