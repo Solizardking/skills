@@ -2,7 +2,7 @@
   "schemaVersion": "onchain-skill-registry/v1",
   "name": "Onchain AI Skill Hub",
   "url": "https://skills.lean.trading",
-  "generatedAt": "2026-12-12T23:20:52.891Z",
+  "generatedAt": "2026-12-12T23:35:34.309Z",
   "chain": "solana",
   "cluster": "mainnet-beta",
   "status": "anchor-ready",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "skillhub-monetization/v1",
-  "generatedAt": "2026-12-12T23:20:42.790Z",
+  "generatedAt": "2026-12-12T23:35:27.063Z",
   "commerceKit": {
     "package": "@solana-commerce/kit",
     "component": "PaymentButton",

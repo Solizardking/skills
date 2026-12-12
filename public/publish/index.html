@@ -331,6 +331,9 @@ Instructions for the agent…
     // Default API: same origin when served by upload-relay; else env override via query
     const params = new URLSearchParams(location.search);
     state.apiBase = (params.get("api") || localStorage.getItem("skillhub_upload_api") || "").replace(/\/$/, "");
+    // Production relay (Render). Used only as a fallback when this page is
+    // served by the static site and the same-origin relay API is absent.
+    const PRODUCTION_RELAY = "https://skillhub-upload-relay-pkpv.onrender.com";
 
     init();
 
@@ -399,6 +402,13 @@ Use this skill when the user wants a minimal example of a published agent skill.
         $("configLine").textContent = `${cfg.network} · fee ${cfg.feeSol} SOL · merchant ${shortAddr(cfg.merchantWallet) || "not set"}`;
         setBanner("info", `Relay online on ${cfg.network}. Fee: ${cfg.feeSol} SOL. ${cfg.merchantWallet ? "" : "Set SKILLHUB_MERCHANT_WALLET on the server before paying."}`);
       } catch (err) {
+        // Static-site hosting has no relay API on this origin — fall back to
+        // the production relay unless the visitor pinned an explicit API base.
+        const explicit = params.get("api") || localStorage.getItem("skillhub_upload_api");
+        if (!explicit && state.apiBase !== PRODUCTION_RELAY) {
+          state.apiBase = PRODUCTION_RELAY;
+          return loadConfig();
+        }
         $("relayStatus").textContent = "offline";
         $("configLine").textContent = "relay offline — start with npm run relay:upload";
         setBanner("warn", `Upload relay not reachable at ${state.apiBase || location.origin}. Run \`npm run relay:upload\` and open http://127.0.0.1:8787/ (or pass ?api=http://127.0.0.1:8787). ${err.message}`);
