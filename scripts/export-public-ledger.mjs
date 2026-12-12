@@ -24,7 +24,9 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
-const SUBMISSIONS = path.join(ROOT, "onchain", "submissions");
+const SUBMISSIONS = process.env.SKILLHUB_UPLOAD_DIR
+  ? path.resolve(process.env.SKILLHUB_UPLOAD_DIR)
+  : path.join(ROOT, "onchain", "submissions");
 const LEDGER_PATH = path.join(ROOT, "onchain", "public-ledger.json");
 const PUBLIC_API = path.join(ROOT, "public", "api");
 
